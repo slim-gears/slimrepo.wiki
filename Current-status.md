@@ -1,5 +1,3 @@
-## Current status
-
 Currently, **Slim Repo** is on it's proof-of-concept stage.
 
 1.  *[Completed]* **Stage 0** - Defining desired usage syntax
