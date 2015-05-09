@@ -1,5 +1,3 @@
-Repository Definition
----
 #### Single entity repository
 Define repository interface, extending `Repository` and containing `EntitySet` getter:
 

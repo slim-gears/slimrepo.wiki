@@ -1,3 +1,5 @@
+## Table of contents
+
 * [Installation](Installation)
 * [Repository definition]()
 	* [Entity definition](Entity-definition)

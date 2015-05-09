@@ -1,6 +1,3 @@
-Entity definition
----
-
 #### Simple entity definition
 
 1. Define plain entity base class with protected or package scope fields. Class name should start with `Abstract`.

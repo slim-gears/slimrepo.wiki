@@ -1,5 +1,3 @@
-Installation for Android project
----
 **Step 1.** Enable annotation processing for your project (if not enabled yet)
 ```groovy
 buildscript {

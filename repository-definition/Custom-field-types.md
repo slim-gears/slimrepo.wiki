@@ -1,5 +1,3 @@
-Custom field types
----
 Custom types support can be added. Let's assume we need to have field of the following class:
 ```java
 public class CustomNumber {
