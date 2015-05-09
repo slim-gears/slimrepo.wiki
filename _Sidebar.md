@@ -1,9 +1,7 @@
 * [Installation](Installation)
 * [Repository definition]()
 	* [Entity definition](Entity-definition)
-	* [Single entity repository](Single-entity-repository)
-	* [Multiple entities repository](Multiple-entities-repository)
-	* [Repository with relationships](Repository-with-relationships)
+	* [Repository definition](Repository-definition)
 	* [Supported field types](Supported-field-types)
 	* [Custom field types](Custom-field-types)
 * [Query]()
@@ -17,14 +15,14 @@
 	* [Query for single field to `Array`](Query-for-single-field-to-array)
 	* [Query for 2 fields to `Map`](Query-for-two-fields-to-map)
 	* [Iterate through query results](Iterate-through-query-results)
-	* [Simplified queries](Simplified-queries) *(use carefully!)*
+	* [Simplified queries](Simplified-queries)
 * [Update]()
 	* [Manual update](Manual-update)
 	* [Update multiple fields](Update-multiple-fields)
 	* [Bulk update with `where`](Bulk-update-with-where)
-	* [Simplified update](Simplified-update) *(use carefully!)*
+	* [Simplified update](Simplified-update)
 * [Delete]()
 	* [Manual delete](Manual-delete)
 	* [Bulk delete with `where`](Bulk-delete-with-where)
-	* [Simplified delete](Simplified-delete) *(use carefully!)*
+	* [Simplified delete](Simplified-delete)
 * [Transactions]()

@@ -36,3 +36,4 @@ public class AbstractOrderEntity {
 
 **See also:**
 - [Repository definition](Repository-definition)
+- [Supported field types](Supported-field-types)
