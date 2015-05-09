@@ -1,4 +1,4 @@
-## Table of contents
+## Table of content
 
 * [Installation](Installation)
 * [Repository definition]()
