@@ -7,7 +7,7 @@ Following types can be used as field types:
 On Android/SQLite following `Parcelable` classes can be used as well:
 * `Location`, `Address`, `Bitmap`, `Uri`, `Bundle`, `Gesture`, `Intent`
 
-Any custom type can be added  
+Any custom type support can be added. See [custom field types](Custom-field-types).
 
 **See also:**
 - [Custom field types](Custom-field-types)
