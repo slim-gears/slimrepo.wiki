@@ -1,4 +1,4 @@
-1. [Install](#install)
+1. [Gradle configuration](#gradle-configuration)
 * [Define repository](#define-repository)
 * [Use repository](#use-repository)
   * [Insert](#insert)
@@ -6,7 +6,7 @@
   * [Update](#update)
   * [Delete](#delete)
 
-## 1. Install
+## 1. Gradle configuration
 **Step 1.** Enable annotation processing for your project (if not enabled yet)
 ```gradle
 buildscript {
