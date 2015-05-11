@@ -1,7 +1,7 @@
 ## Table of content
 
 * [Installation](Installation)
-* [Repository definition]()
+* [Repository definition](Terminology)
     * [Terminology](Terminology)
     * [Entity definition](Entity-definition)
     * [Repository definition](Repository-definition)
