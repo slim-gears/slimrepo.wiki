@@ -38,7 +38,7 @@ dependencies {
 }
 
 ```
-## Defining repository
+## 2. Defining repository
 * [Entity definition](#entity-definition)
 * [Repository definition](#repository-definition)
 
@@ -67,7 +67,7 @@ public interface UserRepository extends Repository {
 }
 ```
 
-## Using repository
+## 3. Using repository
 First, create `UserRepositoryService` instance by instantiating generated `GeneratedUserRepositoryService`:
 
 ```java
