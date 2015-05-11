@@ -1,10 +1,10 @@
-##### Prerequisites:
+#### Prerequisites:
 * [Entity definition](Entity-definition)
 * [Repository definition](Repository-definition)
 
 Any operation on DB is performed using `Repository` instance. In order to get repository instance we need to use `RepositoryService`.
 
-##### Repository definition example:
+#### Repository definition example:
 ```java
 @GenerateEntity
 public class AbstractProductEntity {
