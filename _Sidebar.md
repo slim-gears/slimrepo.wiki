@@ -7,7 +7,7 @@
 	* [Repository definition](Repository-definition)
 	* [Supported field types](Supported-field-types)
 	* [Custom field types](Custom-field-types)
-	* [Generated code](Generated-code)
+	* [Generated code](Generated-classes)
 * [Usage]()
 	* [Repository instantiation](Repository-instantiation)
 	* [Insert](Insert)
