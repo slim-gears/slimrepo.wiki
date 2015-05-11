@@ -1,9 +1,9 @@
-##### Prerequisites:
+#### Prerequisites:
 * [Repository instantiation](Repository-instantiation)
 
 Let's add several products to our DB using several ways:
 
-##### Way 1: Basic
+#### Way 1: Basic
 This is the basic way of performing any CRUD operation. We open repository using `RepositoryService` and then perform all required operations. At the end we close the repository in order to close connection to underlying storage
 ```java
 // instantiate ProductRepositoryService
@@ -19,7 +19,7 @@ try {
     productRepository.close();
 }
 ```
-##### Way 2: More convenient
+#### Way 2: More convenient
 The following way is very similar to the previous one, but automatically performs the following steps:
 
 1. Instantiates the repository
@@ -38,7 +38,7 @@ productRepositoryService.update(new RepositoryService.UpdateAction<ProductReposi
     }
 });
 ```
-##### Way 3: Simplest ([see drawbacks](#drawbacks))
+#### Way 3: Simplest ([see drawbacks](#drawbacks))
 The following way is the most convenient for simple updates of DB. For each call to `products().add(...)` repository will be instantiated and closed.
 ##### Drawbacks:
 > :exclamation: Do not use this for multiple updates or inside the loops. In case of multiple updates - use **Way 1** or **Way 2**  
