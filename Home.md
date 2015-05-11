@@ -1,1 +1,11 @@
-Welcome to the slimrepo wiki!
+### Welcome to Slim Repo Wikipedia
+- [Quick getting started guide](Getting-started)
+- [Installation](Installation)
+- [Terminology](Terminology)
+- [Entity definition](Entity-definition)
+- [Repository definition](Repository-definition)
+- [Repository instantiation](Repository-instantiation)
+- [Insert](Insert)
+- [Query](Query)
+- [Update](Update)
+- [Delete](Delete)
