@@ -8,3 +8,7 @@
 | EntitySet | Encapsulates CRUD operations on specific entity type. EntitySet life time is limited to lifetime of containing `Repository`. Contains cache of retrieved or added entities of the specific entity type |
 | RepositoryService | Factory, allowing to create instance of repository. Repository service also exposes `update()` and `query()` operations allowing to perform scoped CRUD operations.
 | OrmServiceProvider | Container of all facitities, required for operating underlying storage (e.g. `SQLite`/`MySQL`/External web service/etc.)
+
+#### See also:
+* [Entity definition](Entity-definition)
+* [Repository definition](Repository-definition)
