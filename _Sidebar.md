@@ -2,7 +2,7 @@
 
 * [Installation](Installation)
 * [Repository definition]()
-	* [Terminology](Terminology.md)
+	* [Terminology](Terminology)
 	* [Entity definition](Entity-definition)
 	* [Repository definition](Repository-definition)
 	* [Supported field types](Supported-field-types)
