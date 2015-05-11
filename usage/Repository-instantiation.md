@@ -1,6 +1,6 @@
 Any operation on DB is performed using `Repository` instance. In order to get repository instance we need to use `RepositoryService`.
 
-##### Input example:
+##### Repository definition example:
 ```java
 @GenerateEntity
 public class AbstractProductEntity {
