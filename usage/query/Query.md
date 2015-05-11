@@ -20,6 +20,7 @@ try {
 }
 ```
 ##### Way 2: More convenient
+
 The following way is very similar to the previous one, but automatically performs the following steps:
 1. Instantiates the repository
 2. Invokes the provided update action
@@ -37,7 +38,7 @@ List<ProductEntity> products = productRepositoryService.query(new RepositoryServ
     }
 });
 ```
-##### Way 3.1: Simplest ([see drawbacks](#Drawbacks:))
+##### Way 3.1: Simplest ([see drawbacks](#drawbacks))
 The following way is the most convenient for simple queries. For each call to `products().query(...)` repository will be instantiated and closed.
 ##### Drawbacks:
 > Do not use this for multiple queries or inside the loops. In case of multiple queries - use **Way 1** or **Way 2**  
