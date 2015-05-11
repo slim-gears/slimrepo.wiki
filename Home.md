@@ -1,6 +1,6 @@
 ### Welcome to Slim Repo Wikipedia
 - [Quick getting started guide](Getting-started)
-- [Installation](Installation)
+- [Gradle configuration](Gradle-config)
 - [Terminology](Terminology)
 - [Entity definition](Entity-definition)
 - [Repository definition](Repository-definition)
