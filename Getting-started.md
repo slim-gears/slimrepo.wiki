@@ -190,7 +190,8 @@ UserEntity[] users = repoService.query(repo -> {
 
 ### Update
 
-#### Manual entity update:
+##### Manual entity update
+Updating entities by fetching, modifying and saving changes
 
 ```java
 repoService.update(repo -> {
@@ -199,7 +200,7 @@ repoService.update(repo -> {
 });
 ```
 
-#### Bulk update
+##### Bulk update
 Updating all entities, matching `where` criteria:
 
 ```java
@@ -213,7 +214,7 @@ repoService.update(repo -> {
 ```
 
 ### Delete
-
+##### Manual delete
 Delete single entity directly
 
 ```java
@@ -223,7 +224,8 @@ repoService.update(repo -> {
 });
 ```
 
-**Bulk delete**: Deleting all entities, matching `where` criteria
+##### Bulk delete
+Deleting all entities, matching `where` criteria
 
 ```java
 repoService.update(repo -> {
