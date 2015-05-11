@@ -1,3 +1,6 @@
+* [Generated entities](#generated-entities)
+* [Generated repository](#generated-repository)
+
 ### Generated entities:
 For each class, annotated with `@GenerateEntity` entity class will be generated as shown below.
 ##### Input example:
