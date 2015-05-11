@@ -8,7 +8,7 @@
     * [Supported field types](Supported-field-types)
     * [Custom field types](Custom-field-types)
     * [Generated code](Generated-classes)
-* [Usage]()
+* [Usage](Repository-instantiation)
     * [Repository instantiation](Repository-instantiation)
     * [Insert](Insert)
     * [Query](Query)
