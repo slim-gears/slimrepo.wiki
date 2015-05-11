@@ -3,14 +3,14 @@
 * [Query](Query)
 
 ##### Contents
-* [Query count](#Query-count)
-* [Query entities to list](#Query-entities-to-list)
-* [Query entities to array](#Query-entities-to-array)
-* [Query entities to map by field](#Query-entities-to-map-by-field)
-* [Query for first entity](#Query-for-first-entity)
-* [Query single field to list](#Query-single-field-to-list)
-* [Query single field to array](#Query-single-field-to-list)
-* [Query two fields to map](#Query-two-fields-to-map)
+* [Query count](#query-count)
+* [Query entities to list](#query-entities-to-list)
+* [Query entities to array](#query-entities-to-array)
+* [Query entities to map by field](#query-entities-to-map-by-field)
+* [Query for first entity](#query-for-first-entity)
+* [Query single field to list](#query-single-field-to-list)
+* [Query single field to array](#query-single-field-to-list)
+* [Query two fields to map](#query-two-fields-to-map)
 
 ##### Query count
 ```java
