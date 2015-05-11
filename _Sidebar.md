@@ -1,6 +1,6 @@
 ## Table of content
 
-* [Gradle configuration](Gradle-config)
+* [Gradle configuration](Gradle-configuration)
 * [Repository definition](Terminology)
     * [Terminology](Terminology)
     * [Entity definition](Entity-definition)
