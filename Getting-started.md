@@ -1,6 +1,6 @@
-1. [Gradle configuration](#gradle-configuration)
-* [Define repository](#define-repository)
-* [Use repository](#use-repository)
+1. [Configure Gradle](#gradle-configuration)
+* [Define repository](#defining-repository)
+* [Use repository](#using-repository)
   * [Insert](#insert)
   * [Query](#query)
   * [Update](#update)
@@ -38,7 +38,7 @@ dependencies {
 }
 
 ```
-## Define repository
+## Defining repository
 * [Entity definition](#entity-definition)
 * [Repository definition](#repository-definition)
 
@@ -67,7 +67,7 @@ public interface UserRepository extends Repository {
 }
 ```
 
-## Use repository
+## Using repository
 First, create `UserRepositoryService` instance by instantiating generated `GeneratedUserRepositoryService`:
 
 ```java
