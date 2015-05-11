@@ -41,7 +41,7 @@ productRepositoryService.update(new RepositoryService.UpdateAction<ProductReposi
 #### Way 3: Simplest ([see drawbacks](#drawbacks))
 The following way is the most convenient for simple updates of DB. For each call to `products().add(...)` repository will be instantiated and closed.
 ##### Drawbacks:
-> :exclamation: Do not use this for multiple updates or inside the loops. In case of multiple updates - use **Way 1** or **Way 2**  
+> :exclamation: Do not use this for multiple updates or inside the loops. In case of multiple updates - use [Way 1](#way-1-basic) or [Way 2](#way-2-more-convenient)
 
 ```java
 productRepositoryService.products().add(
