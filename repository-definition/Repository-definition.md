@@ -21,4 +21,5 @@ public interface StoreRepository extends Repository {
 **See also:**
 - [Entity definition](Entity-definition)
 - [Supported field types](Supported-field-types)
-- [Simple query](Simple-query.md)
+- [Simple query](Simple-query)
+- [Generated classes](Generated-classes)
