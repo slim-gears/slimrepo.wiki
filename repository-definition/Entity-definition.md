@@ -31,7 +31,7 @@ public class AbstractOrderEntity {
 }
 ```
 
-**See also:**
+#### See also:
 - [Repository definition](Repository-definition)
 - [Supported field types](Supported-field-types)
 - [Generated classes](Generated-classes)
