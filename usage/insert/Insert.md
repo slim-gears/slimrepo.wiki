@@ -21,6 +21,7 @@ try {
 ```
 ##### Way 2: More convenient
 The following way is very similar to the previous one, but automatically performs the following steps:
+
 1. Instantiates the repository
 2. Invokes the provided update action
 3. Saves the changes
