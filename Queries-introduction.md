@@ -4,7 +4,7 @@
 Let's query for products in our DB using several ways:
 
 ##### Way 1: Basic  
-This is the basic way of performing any CRUD operation. We open repository using `RepositoryService` and then perform all required operations. At the end we close the repository in order to close connection to underlying storage
+This is the basic way of performing any CRUD operation. We open repository using `RepositoryService` and then perform all required operations. At the end, we close the repository in order to close the connection to the underlying storage
 ```java
 // instantiate ProductRepositoryService
 // ...
