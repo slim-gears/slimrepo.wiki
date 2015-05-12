@@ -33,9 +33,11 @@ List<ProductEntity> products = productRepositoryService.query((repository) ->
             .toList());
 ```
 ##### Way 3.1: Simplest ([see drawbacks](#drawbacks))
-The following way is the most convenient for simple queries. For each call to `products().query(...)` repository will be instantiated and closed.
+
+The following way is the most convenient for simple queries.
+
 ##### Drawbacks
-> :exclamation: Do not use this for multiple queries or inside the loops. In case of multiple queries - use [Way 1](#way-1-basic) or [Way 2](#way-2-more-convenient)
+> :exclamation: For each call to `products().query(...)` repository will be instantiated and closed. Do not use this for multiple queries or inside the loops. In case of multiple queries - use [Way 1](#way-1-basic) or [Way 2](#way-2-more-convenient)
 
 ```java
 productRepositoryService.products()
