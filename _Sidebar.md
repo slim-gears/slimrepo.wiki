@@ -12,6 +12,7 @@
     * [Repository instantiation](Repository-instantiation)
     * [Insert](Insert)
     * [Query](Query-index)
+        * [Queries introduction](Queries-introduction)
         * [Simple queries](Simple-queries)
         * [Where conditions](Where-conditions)
         * [Queries with order](Queries-with-order)
