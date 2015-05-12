@@ -108,7 +108,7 @@ try (UserRepository repo = repoService.open()) {
 In this case changes will be saved automatically:
 
 ```java
-repoService.update(repo -> {
+repoService.update((UserRepository repo) -> {
 	EntitySet<UserEntity> users = repo.users();
 
 	// Possible syntax
@@ -155,12 +155,11 @@ try (UserRepository repo = repoService.open()) {
 **Option 2** - using `RepositoryService.query()`:
 
 ```java
-UserEntity[] users = repoService.query(repo -> {
+UserEntity[] users = repoService.query((UserRepository repo) ->
 	return repo.users().query()
 		.where(UserEntity.UserFirstName.contains("a"))
 		.prepare()
-		.toArray();
-});
+		.toArray());
 ```
 
 **Option 3** - for short operations there is a convenient ability to use auto-connecting entity set, performing queries using temporary connections:
