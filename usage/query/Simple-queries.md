@@ -1,8 +1,8 @@
-##### Prerequisites
+#### Prerequisites
 * [Repository instantiation](Repository-instantiation)
 * [Query](Query)
 
-##### Contents
+#### Contents
 * [Query count](#query-count)
 * [Query entities to list](#query-entities-to-list)
 * [Query entities to array](#query-entities-to-array)
@@ -12,7 +12,7 @@
 * [Query single field to array](#query-single-field-to-list)
 * [Query two fields to map](#query-two-fields-to-map)
 
-##### Query count
+#### Query count
 ```java
 int productCount = productRepository.products()
     .query()
@@ -21,7 +21,7 @@ int productCount = productRepository.products()
     .count();
 ```
 
-##### Query entities to list
+#### Query entities to list
 ```java
 List<ProductEntity> products = productRepository.products()
     .query()
@@ -30,7 +30,7 @@ List<ProductEntity> products = productRepository.products()
     .toList();
 ```
 
-##### Query entities to array
+#### Query entities to array
 ```java
 // Option 1 - using query-where-prepare
 ProductEntity[] products = productRepository.products()
@@ -44,7 +44,7 @@ ProductEntity[] products = productRepository.products()
     .findWhere(ProductEntity.Name.in("Apple", "Sugar"));
 ```
 
-##### Query entities to map by field
+#### Query entities to map by field
 ```java
 Map<String, ProductEntity> productMap = productRepository.products()
     .query()
@@ -52,7 +52,7 @@ Map<String, ProductEntity> productMap = productRepository.products()
     .selectToMap(ProductEntity.Name);
 ```
 
-##### Query for first entity
+#### Query for first entity
 ```java
 // Option 1 - using query-where-prepare-firstOrDefault
 ProductEntity product = productRepository.products()
@@ -66,7 +66,7 @@ ProductEntity product = productRepository.products()
     .findFirst(ProductEntity.Name.in("Apple", "Sugar"));
 ```
 
-##### Query single field to list
+#### Query single field to list
 ```java
 List<Integer> productIds = productRepository.products()
     .query()
@@ -75,7 +75,7 @@ List<Integer> productIds = productRepository.products()
     .toList();
 ```
 
-##### Query single field to array
+#### Query single field to array
 ```java
 String[] productNames = productRepository.products()
     .query()
@@ -84,7 +84,7 @@ String[] productNames = productRepository.products()
     .toArray();
 ```
 
-##### Query two fields to map
+#### Query two fields to map
 ```java
 Map<Integer, String> productMap = productRepository.products()
     .query()
