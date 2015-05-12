@@ -8,15 +8,12 @@ This is the basic way of performing any CRUD operation. We open repository using
 ```java
 // instantiate ProductRepositoryService
 // ...
-ProductRepository productRepository = productRepositoryService.open();
-try {
+try (productRepositoryService.open()) {
     List<ProductEntity> myProducts = productRepository.products()
         .query()
         .where(ProductEntity.Name.in("Sugar", "Apple"))
         .prepare()
         .toList();
-} finally {
-    productRepository.close();
 }
 ```
 ##### Way 2: More convenient
@@ -28,21 +25,17 @@ The following way is very similar to the previous one, but automatically perform
 3. Closes the repository
 
 ```java
-List<ProductEntity> products = productRepositoryService.query(new RepositoryService.QueryAction<ProductRepository, List<ProductEntity>>() {
-    @Override
-    public List<ProductEntity> execute(ProductRepository repository) {
-        return repository.products()
+List<ProductEntity> products = productRepositoryService.query((repository) ->
+    repository.products()
             .query()
             .where(ProductEntity.Name.in("Sugar", "Apple"))
             .prepare()
-            .toList();
-    }
-});
+            .toList());
 ```
 ##### Way 3.1: Simplest ([see drawbacks](#drawbacks))
 The following way is the most convenient for simple queries. For each call to `products().query(...)` repository will be instantiated and closed.
 ##### Drawbacks
-> :exclamation: Do not use this for multiple queries or inside the loops. In case of multiple queries - use [Way 1](#way-1) or [Way 2](#way-2)
+> :exclamation: Do not use this for multiple queries or inside the loops. In case of multiple queries - use [Way 1](#way-1-basic) or [Way 2](#way-2-more-convenient)
 
 ```java
 productRepositoryService.products()
