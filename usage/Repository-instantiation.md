@@ -10,6 +10,7 @@ Any operation on DB is performed using `Repository` instance. In order to get re
 public class AbstractProductEntity {
     int productId;
     String name;
+    double price;
 }
 
 @GenerateRepository
