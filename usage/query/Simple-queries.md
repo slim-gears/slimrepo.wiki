@@ -91,3 +91,7 @@ Map<Integer, String> productMap = productRepository.products()
     .where(ProductEntity.Name.in("Apple", "Sugar"))
     .selectToMap(ProductEntity.ProductId, ProductEntity.Name);
 ```
+
+#### See also
+* [Where conditions](Where-conditions)
+* [Ordered queries](Ordered-queries)
