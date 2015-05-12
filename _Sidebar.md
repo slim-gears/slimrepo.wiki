@@ -15,7 +15,7 @@
         * [Queries introduction](Queries-introduction)
         * [Simple queries](Simple-queries)
         * [Where conditions](Where-conditions)
-        * [Queries with order](Queries-with-order)
+        * [Ordered queries](Ordered queries)
     * [Update](Update-index)
         * [Manual update](Manual-update)
         * [Bulk update with `where`](Bulk-update-with-where)
