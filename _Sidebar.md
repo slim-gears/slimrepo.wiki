@@ -17,7 +17,6 @@
         * [Queries with order](Queries-with-order)
     * [Update]()
         * [Manual update](Manual-update)
-        * [Update multiple fields](Update-multiple-fields)
         * [Bulk update with `where`](Bulk-update-with-where)
         * [Simplified update](Simplified-update)
     * [Delete]()
