@@ -1,5 +1,6 @@
 ## Table of content
 
+* [Getting started - fast track](Getting-started)
 * [Gradle configuration](Gradle-configuration)
 * [Repository definition](Terminology)
     * [Terminology](Terminology)
