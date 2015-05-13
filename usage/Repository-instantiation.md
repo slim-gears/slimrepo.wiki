@@ -23,7 +23,7 @@ For instantiating repository, defined above, perform the following steps:
 
 **Step 1:** Create `OrmServiceProvider` instance. For Android SQLite, `SqliteOrmServiceProvider` implementation can be used:
 ```java
-OrmServiceProvider ormProvider = new SqliteOrmServiceProvider(context);
+OrmServiceProvider ormProvider = new SqliteOrmServiceProvider(getApplicationContext());
 
 ```  
 **Step 2:** Create `RepositoryService` instance:
@@ -42,7 +42,6 @@ try {
     productRepository.close();
 }
 ```
-
 #### See also:
 * [Insert](Insert)
 * [Query](Query)
