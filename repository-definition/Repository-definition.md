@@ -18,7 +18,7 @@ public interface StoreRepository extends Repository {
     EntitySet<OrderEntity> orders();
 }
 ```
-**See also:**
+#### See also:
 - [Entity definition](Entity-definition)
 - [Supported field types](Supported-field-types)
 - [Simple query](Simple-query)
