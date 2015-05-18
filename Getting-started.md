@@ -229,7 +229,7 @@ Delete single entity directly
 
 ```java
 repoService.update(repo -> {
-	UserEntity user = repo.users().findById(2);
+	UserEntity user = repo.users().findFirst(UserEntity.Id, 2);
 	repo.users().remove(user);
 });
 ```
