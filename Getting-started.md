@@ -43,9 +43,9 @@ dependencies {
 
 | Term                | Explanation                                                     |
 |---------------------|-----------------------------------------------------------------|
-| `Entity`            | Generated data object, POJO                                     |
-| `Repository`        | Represents abstract working session, *unit-of-work* against ORM |
-| `RepositoryService` | Represents a factory, allowing to create `Repository` instances |
+| *Entity*            | Generated data object, POJO                                     |
+| *Repository*        | Represents abstract working session, *unit-of-work* against ORM |
+| *RepositoryService* | Represents a factory, allowing to create `Repository` instances |
 
 ## 3. Defining repository
 * [Entity definition](#entity-definition)
