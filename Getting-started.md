@@ -168,7 +168,7 @@ try (UserRepository repo = repoService.open()) {
 ```java
 UserEntity[] users = repoService.query((UserRepository repo) ->
 	return repo.users().query()
-		.where(UserEntity.UserFirstName.contains("a"))
+		.where(UserEntity.FirstName.contains("a"))
 		.prepare()
 		.toArray());
 ```
@@ -178,7 +178,7 @@ UserEntity[] users = repoService.query((UserRepository repo) ->
 ```java
 UserEntity[] users = repoService.users()
 		.query()
-		.where(UserEntity.UserFirstName.contains("a"))
+		.where(UserEntity.FirstName.contains("a"))
 		.prepare()
 		.toArray();
 ```
@@ -216,7 +216,7 @@ Updating all entities, matching `where` criteria:
 ```java
 repoService.update(repo -> {
 	return repo.users().update()
-		.where(UserEntity.UserFirstName.contains("a"))
+		.where(UserEntity.FirstName.contains("a"))
 		.set(UserEntity.LastVisitDate, Dates.now())
 		.prepare()
 		.execute();
@@ -240,7 +240,7 @@ Deleting all entities, matching `where` criteria
 ```java
 repoService.update(repo -> {
 	return repo.users().delete()
-		.where(UserEntity.UserFirstName.contains("a"))
+		.where(UserEntity.FirstName.contains("a"))
 		.prepare()
 		.execute();
 });
